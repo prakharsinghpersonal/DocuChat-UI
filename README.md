@@ -1,0 +1,1 @@
+# DocuChat-UI\n\n**DocuChat: Enterprise Orchestration UI - Full-stack generative AI interface using React, FastAPI, and LangChain.**\n\n## Tech Stack\n- TypeScript\n- React\n- Python\n- FastAPI\n- LangChain\n
